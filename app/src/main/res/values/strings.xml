@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Gestion Etudiants</string>
+    <string name="btn_add">Ajouter</string>
+    <string name="btn_show">Afficher</string>
+    <string name="hint_nom">Nom</string>
+    <string name="hint_age">Age</string>
+    <string name="btn_update">Modifier</string>
+    <string name="btn_delete">Supprimer</string>
+</resources>
